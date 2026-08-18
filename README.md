@@ -1,3 +1,5 @@
+
+
 # Splendor RL
 
 基于 **Stable-Baselines3 MaskablePPO** 的 2 人无贵族 **璀璨宝石 (Splendor)** 强化学习训练项目。采用**自我对弈 (Self-Play)** 对手池机制，结合**势能奖励塑形 (Potential-Based Reward Shaping, PBRS)**，迭代训练能在真实对局中自己变强的 AI 代理。
@@ -5,7 +7,7 @@
 ---
 
 ## 快速开始
-直接开启与LATEST_GENERATION参数模型对战：  python webapp/server.py       ->      http://127.0.0.1:5000      ->       点击“开始新的一局”
+直接开启与最新模型（agent_latest.zip）对战：  python webapp/server.py       ->      http://127.0.0.1:5000      ->       点击“开始新的一局”
 
 ### 训练环境要求
 
